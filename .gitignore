@@ -1,0 +1,7 @@
+# ffmpeg binaries
+bin/ffmpeg.exe
+bin/ffplay.exe
+bin/ffprobe.exe
+
+# (optional) ignore all exes in bin
+bin/*.exe

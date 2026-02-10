@@ -1,0 +1,11 @@
+PySide6
+pytubefix
+tqdm
+opencv-python
+ultralytics
+easyocr
+matplotlib
+numpy
+Pillow
+python-doctr[torch]
+torch
